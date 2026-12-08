@@ -1,0 +1,148 @@
+body {
+    min-height: 100vh;
+    margin: 0;
+    background: linear-gradient(90deg, #f7e5e8 0%, #fff 50%, #e4ecf8 100%);
+    color: #071b3a;
+    font-family: "Arial Rounded MT Bold", "Trebuchet MS", "Comic Sans MS", sans-serif;
+}
+
+header {
+    position: relative;
+    padding: clamp(3rem, 10vw, 8rem) 1.5rem;
+    text-align: center;
+}
+
+h1 {
+    margin: 0;
+    color: #071b3a;
+    font-family: "Arial Rounded MT Bold", "Trebuchet MS", "Comic Sans MS", sans-serif;
+    font-size: clamp(2.4rem, 8vw, 6rem);
+    font-weight: 900;
+    letter-spacing: .035em;
+    line-height: 1.05;
+    text-shadow: 0 2px 5px rgba(7, 27, 58, 0.18);
+    text-transform: uppercase;
+}
+
+.page-anchor {
+    display: inline-block;
+    margin-top: 1rem;
+    color: #071b3a;
+    font-size: 1.1rem;
+    font-weight: 700;
+    text-underline-offset: 0.2em;
+}
+
+.resume-link {
+    position: absolute;
+    top: 1rem;
+    right: 1.5rem;
+    margin-top: 0;
+}
+
+.game-link {
+    position: absolute;
+    top: 3rem;
+    right: 1.5rem;
+    margin-top: 0;
+}
+
+.nba-wallpaper {
+    display: block;
+    width: min(100%, 56rem);
+    height: auto;
+    margin: 1.5rem auto 0;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    padding: 0 1.5rem 3rem;
+    text-align: left;
+}
+
+ol {
+    width: 100%;
+    max-width: 54rem;
+    padding-left: 2.5rem;
+    font-size: clamp(1.15rem, 2.2vw, 1.5rem);
+    line-height: 1.6;
+    list-style-position: outside;
+}
+
+ol > li {
+    margin-bottom: 2rem;
+}
+
+.player-card {
+    position: relative;
+    padding: 1.25rem;
+    border-radius: 1rem;
+    box-shadow: 0 6px 16px rgba(7, 27, 58, 0.18);
+}
+
+.curry-card {
+    background: #fff3b0;
+}
+
+.edwards-card {
+    background: linear-gradient(135deg, #d9f2d9, #dceaff);
+}
+
+.peterson-card {
+    background: #eadcf7;
+}
+
+.jordan-card {
+    background: #f9dada;
+}
+
+.wemby-card {
+    background: #d9f0d7;
+}
+
+ol ul {
+    margin-top: 0.5rem;
+    padding-left: 2rem;
+    list-style-position: outside;
+}
+
+ol ul li + li {
+    margin-top: 0.5rem;
+}
+
+.player-photo {
+    display: block;
+    width: min(100%, 28rem);
+    height: auto;
+    margin: 1rem 0 0 2rem;
+}
+
+.player-video {
+    display: block;
+    width: min(100%, 35rem);
+    height: auto;
+    aspect-ratio: 16 / 9;
+    margin: 1rem 0 0 2rem;
+    border: 0;
+}
+
+.video-caption {
+    margin: 0.4rem 0 0 2rem;
+    font-size: 0.9rem;
+}
+
+.tableau-section {
+    width: min(calc(100% - 3rem), 67.1875rem);
+    margin: 0 auto 3rem;
+}
+
+.tableau-section h2 {
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+    header {
+        padding-top: 6rem;
+    }
+}
